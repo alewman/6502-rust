@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # Rung 4: interrupts, resets, JAM and DMA stalls in lockstep with the reference
 # (conformance/scenarios/, written by scripts/make_scenarios.py).
 # Usage: scripts/rung4.sh [REFERENCE_PYTHON]

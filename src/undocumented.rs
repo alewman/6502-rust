@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! The 105 opcodes MOS did not document, as the NMOS 6502 executes them
 //! (`_undocumented.py`).
 //!

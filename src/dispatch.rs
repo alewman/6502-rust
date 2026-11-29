@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! The opcode map: which handler, addressing mode and base cycle count each
 //! opcode has (`_dispatch.py`).
 //!

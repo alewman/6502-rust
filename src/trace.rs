@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Boundary traces in the reference's version 1 JSON Lines schema
 //! (6502-python `docs/trace-schema.md`; `trace.py` and `debug.py`).
 //!

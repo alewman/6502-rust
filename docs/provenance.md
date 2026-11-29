@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: MIT -->
 # Provenance
 
 This crate is a transcription of
@@ -20,8 +21,9 @@ tests (GPL-3.0, run as programs) are fetched by the reference's scripts into
 the gitignored `external/`; nothing third-party is committed, in the tree or
 in history (two commits, `76767e4` and `71747eb`).
 
-Counts: 5 clean, 0 cite, 0 rewrite, 0 unclear. Owed, not a breach: SPDX
-headers on each source file (charter rule 2).
+Counts: 5 clean, 0 cite, 0 rewrite, 0 unclear. SPDX headers
+(`SPDX-License-Identifier: MIT`) on every source, script, workflow and Markdown
+file since 2026-11-29 (charter rule 2).
 
 `provenance_check.py` was not run: there is no permissive emulator source
 behind this crate to compare against.

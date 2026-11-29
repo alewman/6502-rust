@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # Rung 1: Klaus Dormann's functional and decimal tests in lockstep with the
 # reference, the first 300,000 boundaries of each on both parts, every access.
 # Usage: scripts/rung1.sh [DORMANN_DIR] [REFERENCE_PYTHON]

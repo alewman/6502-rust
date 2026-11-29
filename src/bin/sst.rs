@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Rung 2: the SingleStepTests 65x02 corpus, the "6502" set on `Mos6502` and
 //! the "nes6502" set on the RP2A03, every case checked as the reference's
 //! `tests/single_step.py` checks it: registers, P (B excluded: the corpus

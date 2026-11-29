@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Loads, stores, register transfers and register increments (`_loads.py`).
 //!
 //! A store writes the register to the effective address and reads nothing

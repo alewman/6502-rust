@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Rung 3: Klaus Dormann's 6502 functional and decimal exercisers, run to
 //! their end traps as the reference's `tests/test_dormann.py` runs them.
 //!

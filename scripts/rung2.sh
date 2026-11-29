@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # Rung 2: SingleStepTests 65x02, "6502" on Mos6502 and "nes6502" on the RP2A03,
 # 2,560,000 cases each (LIMIT=N for the first N cases of each opcode).
 # Usage: scripts/rung2.sh [CORPUS_DIR]

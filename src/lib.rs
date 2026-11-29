@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! A Rust NMOS 6502 core transcribed from
 //! [6502-python](https://github.com/alewman/6502-python) at `741419a` and
 //! proven equivalent to it at every processor boundary.

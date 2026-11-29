@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: MIT -->
 # Lockstep scenarios
 
 A scenario is a program, a host and a number of boundaries, run on both cores:

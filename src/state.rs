@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Values for capturing and restoring NMOS 6502 processor state (`state.py`).
 
 use crate::frame::PollFields;

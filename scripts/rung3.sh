@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # Rung 3: Klaus Dormann's functional test (success trap $3469) and decimal test
 # (ERROR = 0), natively.
 # Usage: scripts/rung3.sh [DORMANN_DIR]

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Write the lockstep scenarios (rungs 1 and 4) into conformance/scenarios/.
 
 Every program here is hand-assembled from the bytes below, so nothing

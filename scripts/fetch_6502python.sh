@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # The reference, 6502-python at the pinned commit, into external/ with a venv.
 # Usage: scripts/fetch_6502python.sh [DEST] [SOURCE]
 #   SOURCE: a git URL or a local clone (default: GitHub). PYTHON picks the

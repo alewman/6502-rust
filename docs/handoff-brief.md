@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: MIT -->
 # Handoff brief: 6502-rust
 
 ## The request

@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: MIT -->
 # 6502-rust
 
 A Rust NMOS 6502 core transcribed from

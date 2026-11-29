@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Shifts, rotates, and memory increment and decrement: the read-modify-writes
 //! (`_shifts.py`).
 //!

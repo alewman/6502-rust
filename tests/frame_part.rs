@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Rung 5: the frame carries a part that is not the NMOS 6502.
 //!
 //! `Toy` implements [`Part`] on the frame alone, as a 65C816 core would: its

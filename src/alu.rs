@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Arithmetic, logic, compare and bit-test instructions (`_alu.py`).
 //!
 //! Every handler here reads one operand from the effective address its

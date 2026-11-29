@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! The frame of a 65xx-family core: interrupt requests, the poll and `step()`
 //! (transcribed from `sixfiveohtwo/frame.py`).
 //!
