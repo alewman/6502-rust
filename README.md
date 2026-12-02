@@ -100,6 +100,13 @@ scripts/seeded_faults.py --vectors external/6502-python/tests/6502_test_vectors 
     --dormann external/6502-python/tests/dormann
 ```
 
+`scripts/ladder.sh` is the gate for every kept change: fmt, clippy `-D
+warnings` and `cargo test --release` on the rustup stable toolchain, then
+rungs 1 to 5, stopping at the first failure; `--faults` adds the seeded
+faults. Green with `--faults` at `c1d07d6` on 2026-12-02 (rustc 1.99.1
+stable, PyPy 7.3.20, `JOBS=3`, 47 min on three shared CPUs; the counts
+above, and 10 of 10 faults caught).
+
 `docs/handoff-brief.md` is the brief this was built from.
 
 ## Licence
