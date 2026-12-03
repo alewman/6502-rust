@@ -1,6 +1,11 @@
 <!-- SPDX-License-Identifier: MIT -->
 # 6502-rust
 
+> **Lineage:** 6502-python → **6502-rust** → 6502-rust-fast · the Rust boards and cores
+> (a2600-rust, a5200-rust, a7800-rust, famicom-rust, huc6280-rust, 65816-rust, w65c02-rust,
+> pokey-rust) pin it · fixes start in 6502-python and flow down by merges ·
+> [family charter](https://github.com/alewman/emulator-lineage/blob/main/docs/charter.md)
+
 A Rust NMOS 6502 core transcribed from
 [6502-python](https://github.com/alewman/6502-python) and proven equivalent
 to it at every processor boundary: boundary kind, cycles, every bus access in
@@ -62,7 +67,8 @@ address and bytes, and the reference's reader disassembles them.
 | SingleStepTests 65x02 | revision `2f6980a2d95757486c7bee24355c360e40e2a224` |
 | Klaus Dormann's tests | functional `6502_functional_test.bin` SHA-256 `fa12bfc7…01953fd`; decimal (amb5l's ca65 port, assembled with cc65 2.19) SHA-256 `b179ca4c…6ca43f` |
 
-Ladder status at this commit, each rung reproduced with the script named on
+Every rung with its command, count, commit and date is also in
+[docs/status.md](docs/status.md). Ladder status at this commit, each rung reproduced with the script named on
 Linux x86_64, rustc 1.93.1, PyPy 7.3.20 (Python 3.11):
 
 | Rung | What | Result | Script |
